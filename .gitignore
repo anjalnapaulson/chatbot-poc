@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*/bin/activate
+*/Scripts/activate
+*/Scripts/activate.bat
+*/Scripts/activate.ps1
+*/Scripts/deactivate.bat
+*/Scripts/deactivate.ps1
+*/Scripts/activate.fish
+*/Scripts/activate.csh
+*/Scripts/activate.nu
+*/Scripts/activate.xsh
+
+# Environment variables
+.env
+.flaskenv
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+/chroma_db/  # Specifically for your ChromaDB persistent client
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.DS_Store # macOS
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# pytest cache
+.pytest_cache/
+
+# Any other temporary files
+*.tmp
+*.bak
